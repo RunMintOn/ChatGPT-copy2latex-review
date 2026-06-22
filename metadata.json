@@ -1,0 +1,6 @@
+{
+  "name": "LaTeX Markdown Editor",
+  "description": "A split-pane editor to write and instantly preview Markdown with robust LaTeX math support powered by KaTeX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
